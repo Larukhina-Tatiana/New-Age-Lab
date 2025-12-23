@@ -869,6 +869,9 @@ body:before {
 }
 
 @media screen and (width <= 480px) {
+  .cards__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
   .cards__card--hidden {
     display: none;
   }
