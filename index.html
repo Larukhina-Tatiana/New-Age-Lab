@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тестове завдання New Age Lab - Макет сайта</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="modern-normalize.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="background"></div>
+
+
+  <header class="header">
+    <div class="language-switcher__bg">
+      <div class="container">
+        <div class="language-switcher" role="group" aria-label="Выбор языка">
+          <button class="language-switcher__button" type="button" aria-pressed="false">
+            Eng
+          </button>
+          <button class="language-switcher__button" type="button" aria-pressed="false">
+            Aze
+          </button>
+          <button class="language-switcher__button language-switcher__button--active" type="button" aria-pressed="true">
+            Рус
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="container">
+      <div class="header-wrapper">
+        <a class="logo" href="#" aria-label="На главную">Logo</a>
+
+        <nav class="subnav" aria-label="Дополнительное меню">
+          <ul class="subnav__list">
+            <li class="subnav__item">
+              <a class="subnav__link" href="#">
+                <svg class="icon icon--subnav">
+                  <use href="images/svg/sprite.svg#icon-subnav"></use>
+                </svg>
+                <span class="subnav__label">LOREM IPSUM DOLOR SIT</span>
+              </a>
+            </li>
+            <li class="subnav__item">
+              <a class="subnav__link" href="#">
+                <svg class="icon icon--subnav">
+                  <use href="images/svg/sprite.svg#icon-subnav"></use>
+                </svg>
+                <span class="subnav__label">LOREM IPSUM DOLOR</span>
+              </a>
+            </li>
+            <li class="subnav__item">
+              <a class="subnav__link" href="#">
+                <svg class="icon icon--subnav">
+                  <use href="images/svg/sprite.svg#icon-subnav"></use>
+                </svg>
+                <span class="subnav__label">LOREM IPSUM DOLOR</span>
+              </a>
+            </li>
+            <li class="subnav__item">
+              <a class="subnav__link" href="#">
+                <svg class="icon icon--subnav">
+                  <use href="images/svg/sprite.svg#icon-subnav"></use>
+                </svg>
+                <span class="subnav__label">LOREM IPSUM</span>
+              </a>
+            </li>
+            <li class="subnav__item active">
+              <a class="subnav__link" href="#">
+                <svg class="icon icon--subnav">
+                  <use href="images/svg/sprite.svg#icon-subnav"></use>
+                </svg>
+                <span class="subnav__label">LOREM IPSUM DOLOR SIT AMET, conectetur adipisicing</span>
+              </a>
+            </li>
+            <li class="subnav__item">
+              <a class="subnav__link" href="#">
+                <svg class="icon icon--subnav">
+                  <use href="images/svg/sprite.svg#icon-subnav"></use>
+                </svg>
+                <span class="subnav__label">LOREM IPSUM DOLOR SIT</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="menu" aria-label="Главное меню">
+        <ul class="menu__list" id="menuList">
+          <li class="menu__item">
+            <a class="menu__link" href="#">Пункт меню</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#">Длинный пункт меню</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#">Очень длинный пункт меню</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#">Еще пункт</a>
+          </li>
+          <li class="menu__item menu__item--active">
+            <a class="menu__link" href="#" aria-current="page">П. меню</a>
+          </li>
+        </ul>
+        <div class="burger__wrapper">
+          <button class="burger" id="burgerBtn" type="button" aria-label="Меню">
+            <span class="burger__line"></span>
+          </button>
+          <span class="burger__text">Меню</span>
+        </div>
+
+      </nav>
+      <div class="menu-overlay" id="menuOverlay" aria-hidden="true"></div>
+    </div>
+  </header>
+  <main>
+    <div class="container container--flex">
+      <section class="block5">
+        <div class="block5__wrapper">
+          <form class="form" id="form-5-1" aria-labelledby="form-title">
+            <h2 class="form__title" id="form-title">Form #5.1</h2>
+
+            <div class="form__group ">
+              <div class="form__column form__column--full">
+                <label class="form__label" for="field-1">Label #1</label>
+                <input class="form__input form__input--full" type="text" id="field-1" name="field-1">
+              </div>
+
+              <div class="form__column">
+                <label class="form__label" for="field-2">Label #2</label>
+                <input class="form__input" type="text" id="field-2" name="field-2">
+              </div>
+              <div class="form__column">
+                <label class="form__label" for="field-4">Label #3</label>
+                <input class="form__input" type="text" id="field-4" name="field-4">
+              </div>
+              <div class="form__column">
+                <label class="form__label" for="field-3">Label #2</label>
+                <input class="form__input" type="text" id="field-3" name="field-3">
+              </div>
+
+              <div class="form__column">
+                <label class="form__label" for="field-5">Label #3</label>
+                <input class="form__input" type="text" id="field-5" name="field-5">
+              </div>
+            </div>
+
+            <button class="button form__button" type="submit">Submit</button>
+          </form>
+
+          <div class="info" id="block-5-2">
+            <div class="info__content">
+              <p class="info__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
+                incididunt ut labore et
+              </p>
+              <p class="info__text info__text--bold">Ut enim ad minim veniam, guis nostrud exercitation</p>
+            </div>
+            <button class="button info__button" type="submit">MORE</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="card-blocks">
+        <h2 class="title visually-hidden">Блок с карточками</h2>
+        <div class="card-blocks__wrapper">
+          <article class="card">
+            <div class="card__media" aria-hidden="true">
+              <img class="card__img" src="images/img6.jpg" alt="images6">
+            </div>
+            <div class="card__content">
+              <a class="card__link" href="#">
+                <h3 class="card__title">LOREM IPSUM DOLOR SIT</h3>
+              </a>
+              <p class="card__text">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__media" aria-hidden="true">
+              <img class="card__img" src="images/img7.jpg" alt="images7">
+            </div>
+            <div class="card__content">
+              <a class="card__link" href="#">
+                <h3 class="card__title">LOREM IPSUM</h3>
+              </a>
+              <p class="card__text">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__media" aria-hidden="true">
+              <img class="card__img" src="images/img8.jpg" alt="images8">
+            </div>
+            <div class="card__content">
+              <a class="card__link" href="#">
+                <h3 class="card__title">LOREM IPSUM DOLOR</h3>
+              </a>
+              <p class="card__text">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do&nbsp;eiusmod tempor Lorem
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="cards">
+        <h2 class="title visually-hidden">Блок с карточками</h2>
+        <div class="cards__list">
+          <article class="minicard">
+            <h3 class="minicard__front">#9</h3>
+            <span class="minicard__back">#9</span>
+          </article>
+          <article class="minicard">
+            <h3 class="minicard__front">#10</h3>
+            <span class="minicard__back">#10</span>
+          </article>
+          <article class="minicard">
+            <h3 class="minicard__front">#11</h3>
+            <span class="minicard__back">#11</span>
+          </article>
+          <article class="minicard">
+            <h3 class="minicard__front">#12</h3>
+            <span class="minicard__back">#12</span>
+          </article>
+
+
+          <!-- карточки, которые скрываются -->
+          <article class="minicard cards__card--hidden">
+            <h3 class="minicard__front">#13</h3>
+            <span class="minicard__back">#13</span>
+          </article>
+          <article class="minicard cards__card--hidden">
+            <h3 class="minicard__front">#14</h3>
+            <span class="minicard__back">#14</span>
+          </article>
+          <article class="minicard cards__card--hidden">
+            <h3 class="minicard__front">#15</h3>
+            <span class="minicard__back">#15</span>
+          </article>
+          <article class="minicard cards__card--hidden">
+            <h3 class="minicard__front">#16</h3>
+            <span class="minicard__back">#16</span>
+          </article>
+          <article class="minicard cards__card--hidden">
+            <h3 class="minicard__front">#17</h3>
+            <span class="minicard__back">#17</span>
+          </article>
+          <article class="minicard cards__card--hidden">
+            <h3 class="minicard__front">#18</h3>
+            <span class="minicard__back">#18</span>
+          </article>
+          <article class="minicard cards__card--hidden">
+            <h3 class="minicard__front">#19</h3>
+            <span class="minicard__back">#19</span>
+          </article>
+          <article class="minicard cards__card--hidden">
+            <h3 class="minicard__front">#20</h3>
+            <span class="minicard__back">#20</span>
+          </article>
+        </div>
+
+        <a class="cards__more" href="#">MORE</a>
+      </section>
+
+      <section class="tiles" aria-labelledby="tiles-title">
+        <h2 class="tiles__title" id="tiles-title">#21</h2>
+        <div class="tiles__list">
+          <div class="tiles__item tiles__item--white">#21.1</div>
+          <div class="tiles__item tiles__item--white">#21.2</div>
+          <div class="tiles__item tiles__item--white">#21.3</div>
+          <div class="tiles__item tiles__item--border-bottom">#21.4</div>
+          <div class="tiles__item tiles__item--border-bottom">#21.5</div>
+          <div class="tiles__item tiles__item--border-bottom">#21.6</div>
+          <div class="tiles__item">#21.7</div>
+          <div class="tiles__item">#21.8</div>
+          <div class="tiles__item">#21.9</div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+  <footer class="footer"></footer>
+  <script src="main.js"></script>
+</body>
+
+</html>
